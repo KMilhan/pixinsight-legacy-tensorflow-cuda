@@ -1,0 +1,8 @@
+.cache/
+artifacts/
+*.log
+*.tmp
+*.bak
+__pycache__/
+pixinsight-legacy-cuda12.sh
+pixinsight-bxt-cuda12.sh
